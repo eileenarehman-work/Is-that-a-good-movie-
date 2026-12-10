@@ -8,5 +8,9 @@
 .box:hover p {
   display: block;
 }
+.align {
+  text-align: center;
+}
+
 
   
