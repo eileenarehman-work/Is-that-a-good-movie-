@@ -8,5 +8,9 @@
   text-align: center;
 }
 
-
+.movies-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
   
