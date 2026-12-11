@@ -1,21 +1,36 @@
 <!DOCTYPE html>
+<html>
 <head>
-  <title> Is that a good movie?
-  </title> 
-  <link rel = "stylesheet" href = "style.css">
-  <body style =  "background-color: black; color: Aliceblue;"">
-    <div style = "color: Aliceblue;">
-      <h1 style = "color: Aliceblue;"> Is that a good movie?</h1
-      <input type = "text" id = "searchbar" onkeyup = "filterMovies()" placeholder= "search"                                               
-    <hr>
-    </div>
-    <div class = "box">
-      <h3>Movie #1</h3>
-      <img src = "images.jpg" alt = "description + movie image">
-      <p>movie review and stuff</p>
-      <br>
-      <span class="star filled">&#9733;</span> <span class="star filled">&#9733;</span> <span class="star filled">&#9733;</span>
-    </div>
-  </body>
+  <title>Is that a good movie?</title> 
+  <link rel="stylesheet" href="style.css">
 </head>
+
+<body style="background-color: black; color: Aliceblue;">
+  <div style="color: Aliceblue;">
+    <h1 style="color: Aliceblue;">Is that a good movie?</h1>
+    <input type="text" id="searchbar" onkeyup="filterMovies()" placeholder="Search for a movie...">
+    <hr>
+  </div>
+
+  <div class="box">
+    <h3>Movie #1</h3>
+    <img src="images.jpg" alt="description + movie image">
+    <p>movie review and stuff</p>
+    <br>
+    <span class="star filled">★</span> <span class="star filled">★</span> <span class="star filled">★</span>
+  </div>
+
+  <!-- using javascript for the first time kinda nervous --> 
+  <script>
+    function filterMovies() {
+      let search = document.getElementById("searchbar").value.toLowerCase();
+      let boxes = document.getElementsByClassName("box");
+      for (let box of boxes) {
+        let text = box.textContent.toLowerCase();
+        box.style.display = text.includes(search) ? "inline-block" : "none";
+      }
+    }
+  </script>
+</body>
+</html>
 
