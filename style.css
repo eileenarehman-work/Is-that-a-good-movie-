@@ -14,8 +14,10 @@
 }
 
 .movies-grid {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
   
