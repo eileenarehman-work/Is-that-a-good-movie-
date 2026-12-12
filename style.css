@@ -14,7 +14,8 @@
 }
 .box:hover p {
   opacity: 1;
-  visibility: visible;
+  max-height: 1000px;
+  margin-top: 8 px;
 }
 .align {
   text-align: center;
