@@ -4,10 +4,11 @@
   overflow-wrap: break-word;
 }
 .box p {
-  display: none;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out:
 }
 .box:hover p {
-  display: block;
+  opacity: 1;
 }
 .align {
   text-align: center;
