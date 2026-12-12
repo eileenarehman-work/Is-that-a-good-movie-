@@ -5,7 +5,10 @@
 }
 .box p {
   opacity: 0;
-  transition: opacity 0.5s ease-in-out;
+  overflow: hidden;
+  margin: 0;
+ transition: opacity 0.5s ease-in-out, max-height 0.5s ease-in-out, margin-top 0.5s ease-in-out;
+}
 }
 .box:hover p {
   opacity: 1;
