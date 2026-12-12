@@ -4,16 +4,18 @@
   overflow-wrap: break-word;
 }
 .box p {
+  position: absoulute;
+  left: 0;
+  right: 0;
+  top: 100%;
   opacity: 0;
-  max-height: 0;
-  overflow: hidden;
-  margin: 0;
+  visibility: 0;
+  z-index: 100;
   transition: opacity 0.5s ease-in-out, max-height 0.5s ease-in-out, margin-top 0.5s ease-in-out;
 }
 .box:hover p {
   opacity: 1;
-  max-height: 300px;
-  margin-top: 8px;
+  visibility: visible;
 }
 .align {
   text-align: center;
