@@ -40,7 +40,8 @@
   height: 20px;
 }
 .bg_gradient {
-  background: linear-gradient(135deg, #090d16 0%, #020305 50%, #0a0a1a 100%);
+  background-color: #000000;
+  background: linear-gradient(135deg, #060816 0%, #010103 48%, #070618 100%);
   min-height: 100vh;
   background-attachment: fixed;
 }
