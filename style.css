@@ -35,9 +35,11 @@
   margin: 0 auto;
 }
 .searchbar {
-  width: 300px;
-  height: 40px;
+  width: 200px;
+  height: 20px;
 }
 .bg_gradient {
-  background: linear-gradient(50deg, navy, black);
+  background: linear-gradient(135deg, #090d16 0%, #020305 50%, #0a0a1a 100%);
+  min-height: 100vh;
+  background-attachment: fixed;
 }
