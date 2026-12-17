@@ -34,8 +34,8 @@
 .center_form {
   margin: 0 auto;
 .searchbar {
-  width: 30px;
-  length: 50px;
+  width: 300px;
+  height: 40px;
 }
 .bg_gradient {
   background: linear-gradient(50deg, navy, black);
