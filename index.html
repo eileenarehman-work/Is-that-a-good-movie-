@@ -172,7 +172,7 @@
         box.style.display = text.includes(search) ? "" : "none";
       }
     }
-    const searchBar = document.getElementById("searchBar");
+    const searchbar = document.getElementById("searchbar");
     const placeholders = [
         "Search for a movie...",
         "Search for a year...",
@@ -183,7 +183,7 @@
     let index = 0;
     setInterval(() => {
         index = (index + 1) % placeholders.length;
-        searchBar.placeholder = placeholders[index];
+        searchbar.placeholder = placeholders[index];
     }, 2000);
   </script>
 </body>
