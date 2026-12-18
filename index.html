@@ -172,6 +172,19 @@
         box.style.display = text.includes(search) ? "" : "none";
       }
     }
+    const searchBar = document.getElementById("searchBar");
+    const placeholders = [
+        "Search for a movie...",
+        "Search for a year...",
+        "Search for a rating...",
+        "Search for a director...",
+        "Search for an actor..."
+    ];
+    let index = 0;
+    setInterval(() => {
+        index = (index + 1) % placeholders.length;
+        searchBar.placeholder = placeholders[index];
+    }, 2000);
   </script>
 </body>
 </html>
